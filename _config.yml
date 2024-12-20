@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Peixuan Han(韩沛煊)"
+title                    : "Peixuan Han (韩沛煊)"
 title_separator          : "-"
 name                     : &name "Peixuan Han"
 description              : &description "personal description"
@@ -24,7 +24,7 @@ author:
   avatar           : "bio.jpg"
   name             : "Peixuan Han"
   # pronouns         : # example: "he/his"  
-  bio              : "NLP researcher"
+  bio              : "take each day as a year, take each year as a day."
   #location         : "U.S."
   # employer         : "University of Illinois"
   # uri              : # URL
