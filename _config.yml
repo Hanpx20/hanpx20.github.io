@@ -21,12 +21,12 @@ repository               : "Hanpx20/hanpx20.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "pic2.jpg"
+  avatar           : "bio.jpg"
   name             : "Peixuan Han"
-  pronouns         : # example: "he/his"  
+  # pronouns         : # example: "he/his"  
   #bio              : "Short biography for the left-hand sidebar"
-  location         : "U.S."
-  employer         : "University of Illinois, Urbana-Champaign"
+  #location         : "U.S."
+  employer         : "University of Illinois"
   uri              : # URL
   email            : "ph16@illinois.edu" 
 
@@ -57,7 +57,7 @@ author:
   # keybase          : # Username
   # instagram        : # Username
   # lastfm           : # Username
-  # linkedin         : # Username
+  linkedin         : "peixuanhan"
   # mastodon         : # URL
   # medium           : # URL
   # pinterest        : # Username
@@ -65,7 +65,7 @@ author:
   # steam            : # Username
   # telegram         : # URL
   # tumblr           : # Username
-  # twitter          : # Username for X / Twitter
+twitter          : "peixuanhakhan"
   # vine             : # Username
   # weibo            : # Username
   # wikipedia        : # Username
