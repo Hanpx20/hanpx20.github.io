@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Peixuan Han's Personal Page"
+title                    : "Peixuan Han(韩沛煊)"
 title_separator          : "-"
 name                     : &name "Peixuan Han"
 description              : &description "personal description"
@@ -24,7 +24,7 @@ author:
   avatar           : "bio.jpg"
   name             : "Peixuan Han"
   # pronouns         : # example: "he/his"  
-  #bio              : "Short biography for the left-hand sidebar"
+  bio              : "NLP researcher"
   #location         : "U.S."
   # employer         : "University of Illinois"
   # uri              : # URL
@@ -34,7 +34,7 @@ author:
   # arxiv            : # URL - Update with the correct link to your profile
   # googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   # impactstory      : # URL
-  orcid            : "https://orcid.org/0009-0008-1084-9936"
+  # orcid            : "https://orcid.org/0009-0008-1084-9936"
   # semantic         : # URL
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   # researchgate     : # URL
