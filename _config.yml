@@ -26,8 +26,8 @@ author:
   # pronouns         : # example: "he/his"  
   #bio              : "Short biography for the left-hand sidebar"
   #location         : "U.S."
-  employer         : "University of Illinois"
-  uri              : # URL
+  # employer         : "University of Illinois"
+  # uri              : # URL
   email            : "ph16@illinois.edu" 
 
   # Academic websites
