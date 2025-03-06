@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-This is Peixuan Han, a first-year PhD student at **the University of Illinois, Urbana-Champaign**, where I'm fortunately advised by Prof. [Heng Ji](https://blender.cs.illinois.edu/hengji.html). My research aims to make language models more trustworthy and helpful.
+This is Peixuan Han, a first-year PhD student at **the University of Illinois, Urbana-Champaign**. My research focuses on **Natural Language Processing** and aims to make language models more trustworthy and helpful. My current interests are LLM reasoning and safety.
 
 To learn more about me, check my CV [here](https://hanpx20.github.io/files/CV_PeixuanHan.pdf)!
 
