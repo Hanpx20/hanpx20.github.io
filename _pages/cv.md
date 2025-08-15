@@ -5,5 +5,5 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
-redirect_to: /files/CV_PeixuanHan.pdf
+redirect_to: /files/Resume-PeixuanHan.pdf
 ---
