@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-This is Peixuan Han, a second-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science, advised by Prof. [Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/). Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025. 
+This is Peixuan Han, a second-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science, advised by Prof. [Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/). I aim to develop dialog systems that help human communicate.
+
+<!-- Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025. 
 
 My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) goal-oriented dialogs, including persuasion and academic rebuttal; 2) social reasoning, social intelligence, and safety of LLMs.
 
@@ -36,4 +38,4 @@ To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resum
 - Zijia Liu, **Peixuan Han**, Haofei Yu, Haoru Li, Jiaxuan You.   [*Time-R1: Towards Comprehensive Temporal Reasoning in LLMs*](https://arxiv.org/pdf/2505.13508)
 
 
-
+ -->
