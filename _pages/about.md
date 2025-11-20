@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-This is Peixuan Han, a second-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science, advised by Prof. [Tianyin Xu](https://tianyin.github.io/). I aim to develop dialog systems that help human communicate.
+This is Peixuan Han, a second-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science. Before coming to UIUC, I had my undergrad in Tsinghua University. I aim to develop dialog systems that help human communicate.
 
 <!-- Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025. 
 
