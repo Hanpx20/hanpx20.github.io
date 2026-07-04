@@ -11,27 +11,31 @@ This is Peixuan Han, a second-year PhD student at **the University of Illinois, 
 
 My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) goal-oriented dialogs, including persuasion and academic rebuttal; 2) social reasoning, social intelligence, and safety of LLMs.
 
-To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resume-PeixuanHan.pdf)! **I'm actively looking for research internships in Summer 2026**, feel free to contact me if you think there may be a match.
+To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resume-PeixuanHan.pdf)! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
 
 
 
 ## Recent Publication
 
-- **Peixuan Han**, Adit Krishnan, Gerald Friedland, Jiaxuan You, Chris Kong.  [*Self-Aligned Reward: Towards Effective and Efficient Reasoners*](https://arxiv.org/pdf/2509.05489)
+- **Peixuan Han**, Hongyi Du, Jiayu Liu, Yihang Sun, Jiaxuan You. [*Ψ-Bench: Evaluating Persona-Sensitive Influencing in Persuasive Dialogues*](https://arxiv.org/pdf/2606.02754).
 
-- **Peixuan Han**, Zijia Liu, Jiaxuan You. [*ToMAP: Training Opponent-Aware LLM Persuaders with Theory of Mind*](https://arxiv.org/pdf/2505.22961)
+- **Peixuan Han**, Yingjie Yu, Jingjun Xu, Jiaxuan You. [*DRPG (Decompose, Retrieve, Plan, Generate): An Agentic Framework for Academic Rebuttal*](https://arxiv.org/pdf/2601.18081) *(ACL'26)*.
+
+- **Peixuan Han**, Adit Krishnan, Gerald Friedland, Jiaxuan You, Chris Kong.  [*Self-Aligned Reward: Towards Effective and Efficient Reasoners*](https://arxiv.org/pdf/2509.05489) *(ICLR'26)*
+
+- **Peixuan Han**, Zijia Liu, Jiaxuan You. [*ToMAP: Training Opponent-Aware LLM Persuaders with Theory of Mind*](https://arxiv.org/pdf/2505.22961) *(ICML'26)*
 
 - **Peixuan Han**, Cheng Qian, Xiusi Chen, Yuji Zhang, Denghui Zhang, Heng Ji. [*Internal Activation as the Polar Star for Steering Unsafe LLM Behavior*](https://arxiv.org/pdf/2502.01042) *(EMNLP'25)*
 
-- Tao Feng, Haozhen Zhang, **Peixuan Han**, Zijie Lei, Jiaxuan You. *GraphPlanner: Graph-Based Agentic Routing for LLMs*
+- Tao Feng, Haozhen Zhang, **Peixuan Han**, Zijie Lei, Jiaxuan You. *GraphPlanner: Graph-Based Agentic Routing for LLMs* *(ICLR'26)*
 
-- Hongyi Du, Jiaqi Su, Jisen Li, Lijie Ding, Yingxuan Yang, **Peixuan Han**, Xiangru Tang, Kunlun Zhu, Jiaxuan You. *Which LLM Multi-Agent Protocol to Choose?*
+- Hongyi Du, Jiaqi Su, Jisen Li, Lijie Ding, Yingxuan Yang, **Peixuan Han**, Xiangru Tang, Kunlun Zhu, Jiaxuan You. *Which LLM Multi-Agent Protocol to Choose?* *(ICML'26)*
 
 - Xiusi Chen, Shanyong Wang, Cheng Qian, Hongru Wang, **Peixuan Han**, Heng Ji. [*DecisionFlow: Advancing Large Language Model as Principled Decision Maker*](https://arxiv.org/pdf/2505.21397) *(EMNLP'25)*
 
 - Kunlun Zhu, Jiaxun Zhang, Ziheng Qi, Nuoxing Shang, Zijia Liu, **Peixuan Han**, Yue Su, Haofei Yu, Jiaxuan You. [*SafeScientist: Toward Risk-Aware Scientific Discoveries by LLM Agents*](https://arxiv.org/pdf/2505.23559) *(EMNLP'25)*
 
-- Alexi Gladstone, Ganesh Nanduru, Md Mofijul Islam, **Peixuan Han**, Hyeonjeong Ha, Aman Chadha, Yilun Du, Heng Ji, Jundong Li, Tariq Iqbal. [*Energy-Based Transformers are Scalable Learners and Thinkers*](https://arxiv.org/abs/2507.02092)
+- Alexi Gladstone, Ganesh Nanduru, Md Mofijul Islam, **Peixuan Han**, Hyeonjeong Ha, Aman Chadha, Yilun Du, Heng Ji, Jundong Li, Tariq Iqbal. [*Energy-Based Transformers are Scalable Learners and Thinkers*](https://arxiv.org/abs/2507.02092) *(ICLR'26)*
 
 - Zijia Liu, **Peixuan Han**, Haofei Yu, Haoru Li, Jiaxuan You.   [*Time-R1: Towards Comprehensive Temporal Reasoning in LLMs*](https://arxiv.org/pdf/2505.13508)
 
