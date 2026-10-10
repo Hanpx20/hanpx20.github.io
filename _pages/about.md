@@ -11,7 +11,7 @@ This is Peixuan Han, a third-year PhD student at **the University of Illinois, U
 
 My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) Scalable, long-horizon LLM reasoning; 2) agent interaction, social intelligence, and safety of LLMs.
 
-To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resume-PeixuanHan.pdf)! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
+To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resume-Peixuan Han.pdf)! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
 
 
 
