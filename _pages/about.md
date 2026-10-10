@@ -7,15 +7,16 @@ redirect_from:
   - /about.html
 ---
 
-This is Peixuan Han, a second-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science, advised by Prof. [Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/). Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025. 
+This is Peixuan Han, a third-year PhD student at **the University of Illinois, Urbana-Champaign**, School of Computing and Data Science, advised by Prof. [Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/). Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025 / 2026. 
 
-My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) goal-oriented dialogs, including persuasion and academic rebuttal; 2) social reasoning, social intelligence, and safety of LLMs.
+My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) Scalable, long-horizon LLM reasoning; 2) agent interaction, social intelligence, and safety of LLMs.
 
 To learn more about me, check my CV [here](https://hanpx20.github.io/files/Resume-PeixuanHan.pdf)! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
 
 
 
 ## Recent Publication
+- **Peixuan Han**, Runhui Wang, Ketan Ramaneti, Jie Hao, Gerald Friedland, Chris Kong. [*Cliff: Learning Process Rewards from the First Mistake*](https://arxiv.org/pdf/2609.02817).
 
 - **Peixuan Han**, Hongyi Du, Jiayu Liu, Yihang Sun, Jiaxuan You. [*Ψ-Bench: Evaluating Persona-Sensitive Influencing in Persuasive Dialogues*](https://arxiv.org/pdf/2606.02754).
 
