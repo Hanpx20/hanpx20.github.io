@@ -9,9 +9,9 @@ redirect_from:
 
 This is Peixuan Han, a third-year PhD student at **the University of Illinois, Urbana-Champaign**, Siebel School of Computing and Data Science, advised by Prof. [Jiaxuan You](https://jiaxuan.web.illinois.edu/). Before coming to UIUC, I earned my bachelor's degree at Tsinghua University, Department of Computer Science. I've also interned at Carnegie Mellon University in 2023 and at Amazon AWS in 2025 / 2026. 
 
-My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) Scalable, long-horizon LLM reasoning; 2) agent interaction, social intelligence, and safety of LLMs.
+My research focuses on **Natural Language Processing**. I strive to develop language agents that can adapt to complex environments and solve real-world issues efficiently and safely. Specifically, my current research focuses are: 1) **User Modeling, Personalization and LLM Alignment**; 2) **Scalable, long-horizon LLM reasoning**.
 
-To learn more about me, check my CV [here](https://hanpx20.github.io/cv/)! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
+To learn more about me, check my **[CV](https://hanpx20.github.io/cv/)**! **I'm actively looking for research internships in Summer 2027**, feel free to contact me if you think there may be a match.
 
 
 
