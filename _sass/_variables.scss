@@ -13,13 +13,13 @@ $paragraph-indent           : false; // true, false (default)
 $indent-var                 : 1.3em;
 
 /* system typefaces */
-$serif                      : Cambria, Georgia, serif;
-$sans-serif                 : Cambria, Georgia, serif;
-$monospace                  : Cambria, Georgia, serif;
+$serif                      : Congenial, Georgia, serif;
+$sans-serif                 : Congenial, Georgia, serif;
+$monospace                  : Congenial, Georgia, serif;
 
 /* sans serif typefaces */
 $sans-serif-narrow          : $sans-serif;
-$helvetica                  : Cambria, Georgia, serif;
+$helvetica                  : Congenial, Georgia, serif;
 
 /* serif typefaces */
 $georgia                    : Georgia, serif;
@@ -105,8 +105,8 @@ $xing-color                 : #006567;
 $link-color                 : #5d4b83;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$masthead-link-color        : #000;
+$masthead-link-color-hover  : #000;
 
 
 /*
