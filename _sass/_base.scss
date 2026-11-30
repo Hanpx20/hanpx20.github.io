@@ -21,6 +21,14 @@ body {
   }
 }
 
+body.home-page {
+  background-color: #f5f0ff;
+  background-image: linear-gradient(rgba(250, 248, 255, 0.68), rgba(250, 248, 255, 0.68)), url("/images/lavender-home-bg.svg");
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
 h1, h2, h3, h4, h5, h6 {
   margin: 2em 0 0.5em;
   line-height: 1.2;

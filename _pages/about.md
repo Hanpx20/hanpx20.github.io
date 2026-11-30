@@ -40,5 +40,24 @@ To learn more about me, check my CV [here](https://hanpx20.github.io/cv/)! **I'm
 
 - Zijia Liu, **Peixuan Han**, Haofei Yu, Haoru Li, Jiaxuan You.   [*Time-R1: Towards Comprehensive Temporal Reasoning in LLMs*](https://arxiv.org/pdf/2505.13508)
 
+{% if site.goatcounter.code %}
+<div class="visitor-stats">
+  <span class="visitor-stats__label">Total visitors</span>
+  <span id="site-visitor-count" class="visitor-stats__count">Loading...</span>
+  <a href="https://{{ site.goatcounter.code }}.goatcounter.com/" target="_blank" rel="noopener">View visit trends</a>
+</div>
+<script>
+  var goatCounterAttempts = 0;
+  (function waitForGoatCounter() {
+    if (window.goatcounter && window.goatcounter.visit_count) {
+      window.goatcounter.visit_count({append: '#site-visitor-count', path: 'TOTAL', no_branding: true});
+    } else if (goatCounterAttempts < 50) {
+      goatCounterAttempts += 1;
+      window.setTimeout(waitForGoatCounter, 100);
+    }
+  })();
+</script>
+{% endif %}
+
 
 

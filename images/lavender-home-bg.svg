@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1400" viewBox="0 0 1800 1400" fill="none">
+  <defs>
+    <linearGradient id="base" x1="120" y1="80" x2="1650" y2="1360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1EAFE"/>
+      <stop offset=".52" stop-color="#F8F5FD"/>
+      <stop offset="1" stop-color="#EEE9F8"/>
+    </linearGradient>
+    <radialGradient id="bloomA" cx="0" cy="0" r="1" gradientTransform="matrix(620 280 -245 543 1390 250)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8C9F2" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#D8C9F2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomB" cx="0" cy="0" r="1" gradientTransform="matrix(610 210 -245 710 260 1110)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CFC2E8" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#CFC2E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomC" cx="0" cy="0" r="1" gradientTransform="matrix(520 120 -135 585 910 640)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4DCF3" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#E4DCF3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1800v1400H0z"/>
+  <path fill="url(#bloomA)" d="M0 0h1800v1400H0z"/>
+  <path fill="url(#bloomB)" d="M0 0h1800v1400H0z"/>
+  <path fill="url(#bloomC)" d="M0 0h1800v1400H0z"/>
+</svg>

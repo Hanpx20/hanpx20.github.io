@@ -108,6 +108,23 @@
   }
 }
 
+.visitor-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45em 1em;
+  margin-top: 3em;
+  padding: 1em 1.25em;
+  border: 1px solid rgba(93, 75, 131, 0.18);
+  border-radius: $border-radius;
+  background: rgba(255, 255, 255, 0.68);
+  color: $text-color;
+  font-size: $type-size-6;
+
+  &__label { font-weight: 600; }
+  &__count { color: $link-color; font-weight: 700; }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
