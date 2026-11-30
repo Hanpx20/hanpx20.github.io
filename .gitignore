@@ -4,6 +4,9 @@ _site/
 # Ignore the directory for local files during development
 local/
 
+# Local GoatCounter test script (do not commit)
+/goatcounter-test-ping.ps1
+
 # Ignore the Gemfile that is generated
 Gemfile.lock
 
