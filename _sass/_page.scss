@@ -51,7 +51,8 @@
 .page__content {
 
   h2 {
-    padding-bottom: 0.5em;
+    margin-top: 2.2em;
+    padding-bottom: 0.55em;
     border-bottom: 1px solid $border-color;
   }
 
@@ -61,7 +62,7 @@
 
   /* paragraph indents */
   p {
-    margin: 0 0 $indent-var;
+    margin: 0 0 1.5em;
 
     /* sibling indentation*/
     @if $paragraph-indent == true {
