@@ -14,19 +14,16 @@ body {
   color: $text-color;
   font-family: $global-font-family;
   line-height: 1.7;
+  background-color: #f5f0ff;
+  background-image: linear-gradient(rgba(250, 248, 255, 0.43), rgba(250, 248, 255, 0.43)), url("/images/lavender-wallpaper.jpg");
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
     overflow: hidden;
   }
-}
-
-body.home-page {
-  background-color: #f5f0ff;
-  background-image: linear-gradient(rgba(250, 248, 255, 0.68), rgba(250, 248, 255, 0.68)), url("/images/lavender-home-bg.svg");
-  background-position: center top;
-  background-size: cover;
-  background-attachment: fixed;
 }
 
 h1, h2, h3, h4, h5, h6 {

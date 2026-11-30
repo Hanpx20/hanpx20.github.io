@@ -18,6 +18,15 @@
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if site.goatcounter.code %}
+      <p class="author__visitor-count">This site has welcomed <strong><span id="site-visitor-count">loading...</span> visitors.</strong></p>
+      <script>
+        fetch("https://{{ site.goatcounter.code }}.goatcounter.com/counter/TOTAL.json")
+          .then(function (response) { return response.json(); })
+          .then(function (data) { document.getElementById("site-visitor-count").textContent = data.count; })
+          .catch(function () { document.getElementById("site-visitor-count").textContent = "—"; });
+      </script>
+    {% endif %}
   </div>
 
   <div class="author__urls-wrapper">
